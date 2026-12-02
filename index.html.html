@@ -1,0 +1,1586 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 18th Birthday Meri Gudiya Khushboo! ✨ | 3 Dec 2008</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FFFBF7',
+            blush: '#FCE7E9',
+            rosegold: '#D88C9A',
+            rosegoldDark: '#B56576',
+            amberGold: '#E8A87C',
+            warmGold: '#D49A6A',
+            deepPlum: '#3D2632',
+            softCocoa: '#6B4C5B',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      background: linear-gradient(135deg, #FFFBF7 0%, #FDF0F3 48%, #FCF3E8 100%);
+      color: #3D2632;
+      overflow-x: hidden;
+    }
+
+    .glass-card {
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(216, 140, 154, 0.28);
+      box-shadow: 0 14px 40px -10px rgba(181, 101, 118, 0.16);
+    }
+
+    @keyframes cuteDrift {
+      0%, 100% { transform: translateY(0px) rotate(-4deg) scale(1); }
+      50% { transform: translateY(-18px) rotate(4deg) scale(1.04); }
+    }
+
+    @keyframes cuteDriftReverse {
+      0%, 100% { transform: translateY(0px) rotate(4deg) scale(1); }
+      50% { transform: translateY(-15px) rotate(-4deg) scale(1.03); }
+    }
+
+    .float-toy-1 { animation: cuteDrift 6.2s ease-in-out infinite; }
+    .float-toy-2 { animation: cuteDriftReverse 7.4s ease-in-out 1.2s infinite; }
+    .float-toy-3 { animation: cuteDrift 8.1s ease-in-out 2.1s infinite; }
+    .float-toy-4 { animation: cuteDriftReverse 6.8s ease-in-out 0.7s infinite; }
+
+    @keyframes flicker {
+      0%, 100% {
+        transform: translateX(-50%) scale(1) rotate(-2deg);
+        box-shadow: 0 0 14px #FFB703, 0 0 28px #FB8500, 0 0 42px rgba(255, 183, 3, 0.55);
+      }
+      33% {
+        transform: translateX(-50%) scale(1.08, 0.94) rotate(2deg);
+        box-shadow: 0 0 18px #FFB703, 0 0 34px #FB8500, 0 0 48px rgba(255, 183, 3, 0.7);
+      }
+      66% {
+        transform: translateX(-50%) scale(0.95, 1.06) rotate(-1deg);
+        box-shadow: 0 0 12px #FFB703, 0 0 24px #FB8500, 0 0 38px rgba(255, 183, 3, 0.45);
+      }
+    }
+
+    .flame-active {
+      animation: flicker 1.2s infinite ease-in-out;
+      transform-origin: bottom center;
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.8; transform: translate(-50%, 0) scale(0.6); }
+      100% { opacity: 0; transform: translate(-42%, -36px) scale(1.9); }
+    }
+
+    .smoke-puff { animation: smokeRise 1.4s ease-out forwards; }
+
+    .perspective-1000 { perspective: 1000px; }
+    .preserve-3d {
+      transform-style: preserve-3d;
+      transition: transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+    }
+    .backface-hidden {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .rotate-y-180 { transform: rotateY(180deg); }
+
+    .gift-lid {
+      transition: transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+    }
+    .gift-opened .gift-lid {
+      transform: translateY(-64px) rotate(-15deg) scale(1.04);
+      opacity: 0.12;
+    }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 4px; }
+      50% { height: 15px; }
+    }
+    .eq-playing .eq-bar-1 { animation: eqBounce 0.55s infinite ease-in-out; }
+    .eq-playing .eq-bar-2 { animation: eqBounce 0.45s infinite ease-in-out 0.15s; }
+    .eq-playing .eq-bar-3 { animation: eqBounce 0.6s infinite ease-in-out 0.3s; }
+
+    .rot-90 {
+      transform: rotate(90deg) scale(1.36);
+      transform-origin: center center;
+    }
+    .rot-180 {
+      transform: rotate(180deg);
+      transform-origin: center center;
+    }
+    .rot-270 {
+      transform: rotate(270deg) scale(1.36);
+      transform-origin: center center;
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 8px 25px -4px rgba(181, 101, 118, 0.38); }
+      50% { box-shadow: 0 12px 34px -2px rgba(212, 154, 106, 0.6); }
+    }
+    .btn-glow { animation: pulseGlow 3s infinite ease-in-out; }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-rosegold/30 selection:text-deepPlum relative min-h-screen">
+
+  <!-- WELCOME SURPRISE CURTAIN (Triggers The Untamed Flute + Confetti immediately on open) -->
+  <div
+    id="welcomeCurtain"
+    class="fixed inset-0 z-[60] flex items-center justify-center p-5 bg-gradient-to-br from-[#FFFBF7] via-[#FCE7E9] to-[#FCF3E8] transition-all duration-700"
+  >
+    <div class="max-w-md w-full glass-card rounded-[2.2rem] p-8 sm:p-10 text-center border-2 border-rosegold/40 shadow-2xl space-y-5">
+      <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-rosegoldDark to-amberGold text-white flex items-center justify-center text-4xl shadow-lg animate-bounce">
+        🎁
+      </div>
+      <div class="space-y-2">
+        <p class="font-script text-3xl text-rosegoldDark">3 December 2008 ✨</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-deepPlum leading-tight">
+          Happy 18th Birthday, Meri Gudiya! ❤️
+        </h2>
+        <p class="text-sm text-softCocoa leading-relaxed">
+          Tumhare bhai <strong class="text-deepPlum">Sambhav</strong> ne tumhare liye ek chhota sa surprise banaya hai...
+        </p>
+      </div>
+      <button
+        id="openSurpriseBtn"
+        type="button"
+        class="w-full py-4 px-6 rounded-full bg-gradient-to-r from-rosegoldDark via-rosegold to-warmGold text-white font-bold text-base sm:text-lg shadow-xl btn-glow hover:scale-[1.03] active:scale-95 transition-transform cursor-pointer"
+      >
+        ✨ Open Your Surprise ❤️
+      </button>
+    </div>
+  </div>
+
+  <!-- The Untamed Flute Continuous Loop Audio -->
+  <audio id="untamedAudio" src="untamed.mp3" loop preload="auto"></audio>
+
+  <!-- Full-Screen Celebration Confetti Canvas -->
+  <canvas id="celebrationCanvas" class="fixed inset-0 pointer-events-none z-50 w-full h-full"></canvas>
+
+  <!-- CUTE FLOATING BACKGROUND LAYER -->
+  <div aria-hidden="true" class="fixed inset-0 pointer-events-none overflow-hidden z-0 select-none">
+    <div class="absolute top-20 left-2 sm:left-8 opacity-65 float-toy-1">
+      <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/80 backdrop-blur-sm border border-sky-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-12 h-12 sm:w-14 sm:h-14">
+          <circle cx="40" cy="40" r="34" fill="#2196F3" />
+          <circle cx="40" cy="44" r="27" fill="#FFFFFF" />
+          <ellipse cx="33" cy="25" rx="7" ry="9" fill="#FFFFFF" stroke="#222" stroke-width="1.5" />
+          <ellipse cx="47" cy="25" rx="7" ry="9" fill="#FFFFFF" stroke="#222" stroke-width="1.5" />
+          <circle cx="35" cy="26" r="2.5" fill="#222" />
+          <circle cx="45" cy="26" r="2.5" fill="#222" />
+          <circle cx="40" cy="34" r="4.5" fill="#E53935" />
+          <circle cx="38.5" cy="32.5" r="1.3" fill="#FFF" />
+          <line x1="40" y1="38.5" x2="40" y2="52" stroke="#222" stroke-width="1.6" />
+          <path d="M24 47 Q40 62 56 47" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" />
+          <line x1="16" y1="36" x2="29" y2="39" stroke="#222" stroke-width="1.3" />
+          <line x1="15" y1="43" x2="29" y2="43" stroke="#222" stroke-width="1.3" />
+          <line x1="51" y1="39" x2="64" y2="36" stroke="#222" stroke-width="1.3" />
+          <line x1="51" y1="43" x2="65" y2="43" stroke="#222" stroke-width="1.3" />
+          <rect x="22" y="64" width="36" height="5" rx="2.5" fill="#E53935" />
+          <circle cx="40" cy="68" r="4.5" fill="#FFD54F" stroke="#222" stroke-width="1.2" />
+        </svg>
+        <span class="text-[9px] font-bold text-sky-700 leading-none">Doraemon</span>
+      </div>
+    </div>
+
+    <div class="absolute top-24 right-2 sm:right-10 opacity-70 float-toy-2">
+      <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/80 backdrop-blur-sm border border-amber-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-12 h-12 sm:w-14 sm:h-14">
+          <path d="M22 18 L34 26 L20 30 Z" fill="#E53935" />
+          <path d="M58 18 L46 26 L60 30 Z" fill="#E53935" />
+          <circle cx="40" cy="43" r="31" fill="#FFD54F" />
+          <circle cx="40" cy="46" r="24" fill="#FFFFFF" />
+          <ellipse cx="33" cy="29" rx="6.5" ry="8.5" fill="#FFFFFF" stroke="#222" stroke-width="1.5" />
+          <ellipse cx="47" cy="29" rx="6.5" ry="8.5" fill="#FFFFFF" stroke="#222" stroke-width="1.5" />
+          <circle cx="35" cy="30" r="2.3" fill="#222" />
+          <circle cx="45" cy="30" r="2.3" fill="#222" />
+          <circle cx="40" cy="37" r="4" fill="#FF7043" />
+          <path d="M26 49 Q40 61 54 49" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round" />
+          <rect x="24" y="65" width="32" height="4.5" rx="2" fill="#42A5F5" />
+          <circle cx="40" cy="68" r="4" fill="#FFD54F" stroke="#222" stroke-width="1.2" />
+        </svg>
+        <span class="text-[9px] font-bold text-amber-700 leading-none">Dorami 🎀</span>
+      </div>
+    </div>
+
+    <div class="hidden sm:flex absolute top-[32%] left-4 lg:left-10 opacity-60 float-toy-3">
+      <div class="w-20 h-20 rounded-full bg-white/80 backdrop-blur-sm border border-rose-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-13 h-13">
+          <circle cx="40" cy="42" r="28" fill="#FFCCBC" />
+          <path d="M16 34 Q24 14 48 16 Q64 18 62 36 Q52 24 38 24 Q24 24 16 34 Z" fill="#212121" />
+          <path d="M23 33 Q29 28 35 33" fill="none" stroke="#212121" stroke-width="4.5" stroke-linecap="round" />
+          <path d="M43 33 Q49 28 55 33" fill="none" stroke="#212121" stroke-width="4.5" stroke-linecap="round" />
+          <circle cx="30" cy="40" r="4.5" fill="#212121" />
+          <circle cx="29" cy="39" r="1.5" fill="#FFF" />
+          <circle cx="49" cy="40" r="4.5" fill="#212121" />
+          <circle cx="48" cy="39" r="1.5" fill="#FFF" />
+          <circle cx="22" cy="49" r="4.5" fill="#FF8A80" opacity="0.6" />
+          <ellipse cx="42" cy="54" rx="5" ry="4" fill="#E53935" />
+        </svg>
+        <span class="text-[9px] font-bold text-rose-700 leading-none">Shinchan</span>
+      </div>
+    </div>
+
+    <div class="hidden sm:flex absolute top-[38%] right-4 lg:right-10 opacity-65 float-toy-4">
+      <div class="w-20 h-20 rounded-full bg-white/80 backdrop-blur-sm border border-pink-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-13 h-13">
+          <circle cx="22" cy="22" r="9" fill="#2D2D2D" />
+          <circle cx="58" cy="22" r="9" fill="#2D2D2D" />
+          <ellipse cx="40" cy="43" rx="28" ry="25" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1.5" />
+          <ellipse cx="29" cy="40" rx="7" ry="8.5" transform="rotate(-15 29 40)" fill="#2D2D2D" />
+          <ellipse cx="51" cy="40" rx="7" ry="8.5" transform="rotate(15 51 40)" fill="#2D2D2D" />
+          <circle cx="30" cy="39" r="2.5" fill="#FFF" />
+          <circle cx="50" cy="39" r="2.5" fill="#FFF" />
+          <ellipse cx="40" cy="48" rx="4" ry="2.8" fill="#2D2D2D" />
+          <path d="M34 53 Q40 58 46 53" fill="none" stroke="#2D2D2D" stroke-width="2" stroke-linecap="round" />
+          <circle cx="23" cy="50" r="3.5" fill="#F48FB1" opacity="0.65" />
+          <circle cx="57" cy="50" r="3.5" fill="#F48FB1" opacity="0.65" />
+        </svg>
+        <span class="text-[9px] font-bold text-pink-700 leading-none">Cute Panda 🐼</span>
+      </div>
+    </div>
+
+    <div class="hidden md:flex absolute top-[63%] left-6 opacity-60 float-toy-2">
+      <div class="w-20 h-20 rounded-full bg-white/80 backdrop-blur-sm border border-orange-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-13 h-13">
+          <circle cx="40" cy="42" r="26" fill="#F5B07E" />
+          <path d="M18 32 Q40 12 62 32 Q54 24 40 24 Q26 24 18 32 Z" fill="#212121" />
+          <circle cx="40" cy="28" r="2.5" fill="#E53935" />
+          <circle cx="31" cy="40" r="3.2" fill="#212121" />
+          <circle cx="49" cy="40" r="3.2" fill="#212121" />
+          <path d="M31 51 Q40 59 49 51" fill="none" stroke="#212121" stroke-width="2.2" stroke-linecap="round" />
+          <circle cx="60" cy="60" r="8" fill="#FFB300" stroke="#E65100" stroke-width="1.2" />
+        </svg>
+        <span class="text-[9px] font-bold text-orange-700 leading-none">Bheem & Laddu</span>
+      </div>
+    </div>
+
+    <div class="hidden md:flex absolute top-[66%] right-6 opacity-60 float-toy-1">
+      <div class="w-20 h-20 rounded-full bg-white/80 backdrop-blur-sm border border-red-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-13 h-13">
+          <ellipse cx="40" cy="41" rx="25" ry="29" fill="#E53935" />
+          <path d="M40 12 L40 70 M15 41 L65 41 M22 21 L58 61 M58 21 L22 61" stroke="#8E0000" stroke-width="1" opacity="0.55" />
+          <path d="M21 37 Q28 29 36 41 Q28 48 21 37 Z" fill="#FFFFFF" stroke="#111" stroke-width="2.2" />
+          <path d="M59 37 Q52 29 44 41 Q52 48 59 37 Z" fill="#FFFFFF" stroke="#111" stroke-width="2.2" />
+        </svg>
+        <span class="text-[9px] font-bold text-red-700 leading-none">Spidey 🕷️</span>
+      </div>
+    </div>
+
+    <div class="absolute bottom-14 left-3 sm:left-12 opacity-60 float-toy-4">
+      <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/80 backdrop-blur-sm border border-amber-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-12 h-12">
+          <circle cx="23" cy="23" r="9" fill="#A1663E" />
+          <circle cx="23" cy="23" r="4.5" fill="#E6B89C" />
+          <circle cx="57" cy="23" r="9" fill="#A1663E" />
+          <circle cx="57" cy="23" r="4.5" fill="#E6B89C" />
+          <circle cx="40" cy="44" r="25" fill="#B87A4E" />
+          <ellipse cx="40" cy="50" rx="11" ry="8.5" fill="#F3D5BD" />
+          <circle cx="31" cy="39" r="3" fill="#2D1B12" />
+          <circle cx="49" cy="39" r="3" fill="#2D1B12" />
+          <ellipse cx="40" cy="47" rx="3.5" ry="2.5" fill="#3E2723" />
+          <path d="M35 52 Q40 56 45 52" fill="none" stroke="#3E2723" stroke-width="1.8" stroke-linecap="round" />
+        </svg>
+        <span class="text-[9px] font-bold text-amber-800 leading-none">Soft Teddy 🧸</span>
+      </div>
+    </div>
+
+    <div class="absolute bottom-16 right-3 sm:right-12 opacity-60 float-toy-3">
+      <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-white/80 backdrop-blur-sm border border-pink-200 shadow-md flex flex-col items-center justify-center p-1">
+        <svg viewBox="0 0 80 80" class="w-12 h-12">
+          <ellipse cx="30" cy="20" rx="5.5" ry="15" transform="rotate(-10 30 20)" fill="#FFF0F5" stroke="#F48FB1" stroke-width="1.5" />
+          <ellipse cx="50" cy="20" rx="5.5" ry="15" transform="rotate(10 50 20)" fill="#FFF0F5" stroke="#F48FB1" stroke-width="1.5" />
+          <circle cx="40" cy="48" r="23" fill="#FFF5F8" stroke="#F8BBD0" stroke-width="1.5" />
+          <circle cx="32" cy="45" r="2.8" fill="#3D2632" />
+          <circle cx="48" cy="45" r="2.8" fill="#3D2632" />
+          <polygon points="37,51 43,51 40,54" fill="#EC407A" />
+          <path d="M35 56 Q40 60 45 56" fill="none" stroke="#3D2632" stroke-width="1.7" stroke-linecap="round" />
+        </svg>
+        <span class="text-[9px] font-bold text-pink-700 leading-none">Bunny Toy 🐰</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STICKY GLASSMORPHISM NAVBAR -->
+  <header class="sticky top-0 z-40 backdrop-blur-md bg-cream/85 border-b border-rosegold/25 shadow-sm">
+    <div class="max-w-6xl mx-auto px-3 sm:px-6 py-2.5 flex flex-wrap items-center justify-between gap-2">
+      <a href="#top" class="flex items-center gap-2 group">
+        <span class="w-9 h-9 rounded-full bg-gradient-to-tr from-rosegoldDark to-amberGold text-white flex items-center justify-center font-serif font-bold text-base shadow-sm group-hover:scale-105 transition-transform">
+          18
+        </span>
+        <div>
+          <span class="font-serif font-bold text-base sm:text-lg text-deepPlum block leading-none">
+            Meri Gudiya Khushboo <span class="text-rosegoldDark">❤️</span>
+          </span>
+          <span class="text-[10px] font-semibold text-softCocoa tracking-wide">
+            3 Dec 2008 • Tumhara Bhai Sambhav
+          </span>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-5 text-xs font-semibold text-softCocoa">
+        <a href="#cake-section" class="hover:text-rosegoldDark transition-colors">🎂 18th Cake</a>
+        <a href="#letter-section" class="hover:text-rosegoldDark transition-colors">💌 Mere Dil Ki Baat</a>
+        <a href="#gallery-section" class="hover:text-rosegoldDark transition-colors">📸 20 Pyari Yaadein</a>
+        <a href="#cards-section" class="hover:text-rosegoldDark transition-colors">🃏 7 Pyare Naam</a>
+        <a href="#wishwall-section" class="hover:text-rosegoldDark transition-colors">📝 Wish Wall</a>
+      </nav>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button
+          id="musicPlayBtn"
+          type="button"
+          aria-pressed="false"
+          class="flex items-center gap-2 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-xs font-semibold bg-white hover:bg-blush/70 text-deepPlum border border-rosegold/35 shadow-sm transition-all active:scale-95"
+          title="Play / Pause The Untamed Flute"
+        >
+          <span id="eqVisualizer" class="flex items-end gap-0.5 h-3.5 w-3">
+            <span class="eq-bar-1 w-0.5 h-1.5 bg-rosegoldDark rounded-full"></span>
+            <span class="eq-bar-2 w-0.5 h-2.5 bg-amberGold rounded-full"></span>
+            <span class="eq-bar-3 w-0.5 h-2 bg-rosegoldDark rounded-full"></span>
+          </span>
+          <span id="musicBtnText" class="max-w-[140px] sm:max-w-[180px] truncate">▶️ The Untamed Flute</span>
+        </button>
+
+        <button
+          id="confettiBlastBtn"
+          type="button"
+          class="px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-full text-xs font-bold bg-gradient-to-r from-rosegoldDark to-warmGold text-white shadow-sm hover:opacity-95 transition-all active:scale-95"
+          title="Celebrate!"
+        >
+          🎉 Celebrate
+        </button>
+      </div>
+    </div>
+
+    <div class="flex lg:hidden items-center justify-around border-t border-rosegold/15 py-1.5 px-2 text-[11px] font-semibold text-softCocoa bg-white/60 overflow-x-auto gap-2">
+      <a href="#cake-section" class="whitespace-nowrap px-2 py-0.5 rounded-full hover:bg-blush">🎂 Cake</a>
+      <a href="#letter-section" class="whitespace-nowrap px-2 py-0.5 rounded-full hover:bg-blush">💌 Dil Ki Baat</a>
+      <a href="#gallery-section" class="whitespace-nowrap px-2 py-0.5 rounded-full hover:bg-blush">📸 20 Photos</a>
+      <a href="#cards-section" class="whitespace-nowrap px-2 py-0.5 rounded-full hover:bg-blush">🃏 7 Naam</a>
+      <a href="#wishwall-section" class="whitespace-nowrap px-2 py-0.5 rounded-full hover:bg-blush">📝 Wishes</a>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main id="top" class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pb-24 space-y-20 sm:space-y-28">
+
+    <!-- 1. HERO SECTION -->
+    <section class="pt-8 sm:pt-14 text-center space-y-7">
+      <div class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2 max-w-2xl mx-auto">
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-rosegold/30 text-xs font-semibold text-rosegoldDark shadow-xs">👑 Chota Don</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-amberGold/40 text-xs font-semibold text-warmGold shadow-xs">🍬 Kaju Katli</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-rosegold/30 text-xs font-semibold text-deepPlum shadow-xs">🎀 Dorami</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-amberGold/40 text-xs font-semibold text-rosegoldDark shadow-xs">🟡 Meri Laddu</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-rosegold/30 text-xs font-semibold text-deepPlum shadow-xs">♊ Meri Gemini</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-amberGold/40 text-xs font-semibold text-warmGold shadow-xs">🧸 Meri Gudiya</span>
+        <span class="px-3 py-1 rounded-full bg-white/85 border border-rosegold/30 text-xs font-semibold text-rosegoldDark shadow-xs">💖 Kuchu</span>
+      </div>
+
+      <div class="space-y-4 max-w-3xl mx-auto">
+        <p class="font-script text-3xl sm:text-4xl text-rosegoldDark">
+          3 December 2008 se aaj 18 saal ki ho gayi meri jaan...
+        </p>
+        <h1 class="font-serif text-4xl sm:text-6xl md:text-7xl font-bold text-deepPlum leading-[1.08] tracking-tight">
+          Happy 18th Birthday, <br />
+          <span class="bg-gradient-to-r from-rosegoldDark via-rosegold to-warmGold bg-clip-text text-transparent">
+            Meri Gudiya Khushboo!
+          </span>
+        </h1>
+        <p class="text-base sm:text-lg text-softCocoa max-w-2xl mx-auto leading-relaxed">
+          Meri <strong class="text-deepPlum">Kuchu</strong>, meri <strong class="text-deepPlum">Kaju Katli</strong>, meri <strong class="text-deepPlum">Dorami</strong> aur mere ghar ki <strong class="text-deepPlum">Chota Don</strong>—aaj ka din sirf aur sirf aapke naam. Yeh chhota sa surprise maine apne poore dil se sirf aapke liye banaya hai. ❤️
+        </p>
+      </div>
+
+      <div class="max-w-2xl mx-auto glass-card rounded-3xl p-5 sm:p-7 relative">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <p id="countdownHeading" class="text-xs sm:text-sm uppercase tracking-widest font-bold text-rosegoldDark">
+            🎉 Happy 18th Birthday Celebration Mode!
+          </p>
+          <button
+            id="toggleMidnightPreviewBtn"
+            type="button"
+            class="px-3 py-1 rounded-full text-[11px] font-semibold bg-blush/90 hover:bg-rosegold/25 text-rosegoldDark border border-rosegold/30 transition-all active:scale-95"
+          >
+            ✨ Countdown / Celebration Toggle
+          </button>
+        </div>
+
+        <div id="countdownGrid" class="grid grid-cols-4 gap-2 sm:gap-4">
+          <div class="bg-white/90 rounded-2xl p-3 sm:p-4 border border-rosegold/20">
+            <div id="cd-days" class="font-serif text-2xl sm:text-4xl font-bold text-deepPlum">18</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-softCocoa uppercase tracking-wider mt-1">Years</div>
+          </div>
+          <div class="bg-white/90 rounded-2xl p-3 sm:p-4 border border-rosegold/20">
+            <div id="cd-hours" class="font-serif text-2xl sm:text-4xl font-bold text-deepPlum">03</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-softCocoa uppercase tracking-wider mt-1">Dec</div>
+          </div>
+          <div class="bg-white/90 rounded-2xl p-3 sm:p-4 border border-rosegold/20">
+            <div id="cd-mins" class="font-serif text-2xl sm:text-4xl font-bold text-deepPlum">12</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-softCocoa uppercase tracking-wider mt-1">AM</div>
+          </div>
+          <div class="bg-white/90 rounded-2xl p-3 sm:p-4 border border-rosegold/20">
+            <div id="cd-secs" class="font-serif text-2xl sm:text-4xl font-bold text-rosegoldDark">❤️</div>
+            <div class="text-[11px] sm:text-xs font-semibold text-softCocoa uppercase tracking-wider mt-1">Forever</div>
+          </div>
+        </div>
+
+        <p id="countdownSubtext" class="text-xs sm:text-sm text-softCocoa mt-3.5 font-medium">
+          Aaj meri Laddu 18 saal ki ho gayi hai! Bhagwan kare aapki har khushi dugni hoti rahe! 🌸
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 pt-1">
+        <a
+          href="#letter-section"
+          class="px-6 py-3.5 rounded-full bg-gradient-to-r from-rosegoldDark to-amberGold text-white font-semibold text-sm sm:text-base btn-glow hover:scale-[1.02] transition-transform"
+        >
+          💌 Mere Dil Ki Baat Padho
+        </a>
+        <a
+          href="#cake-section"
+          class="px-6 py-3.5 rounded-full bg-white/95 hover:bg-blush/70 text-deepPlum border border-rosegold/35 font-semibold text-sm sm:text-base shadow-sm transition-all"
+        >
+          🎂 18th Birthday Cake Kaato
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. INTERACTIVE 18TH BIRTHDAY CAKE -->
+    <section id="cake-section" class="scroll-mt-28">
+      <div class="glass-card rounded-[2rem] p-6 sm:p-12 text-center relative overflow-hidden">
+        <div class="absolute -top-24 -right-24 w-64 h-64 rounded-full bg-amberGold/15 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-24 -left-24 w-64 h-64 rounded-full bg-rosegold/20 blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-xl mx-auto space-y-2.5 mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">18th Birthday Special</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-deepPlum">
+            Aankhein Band Karo Aur Wish Maango, Meri Laddu!
+          </h2>
+          <p id="cakeInstruction" class="text-sm sm:text-base text-softCocoa">
+            Har ek candle pe tap karke unhe bujhao (ya neeche button dabao)—aur apni 18th birthday ki wish maango! ✨
+          </p>
+        </div>
+
+        <div class="relative max-w-sm mx-auto pt-14 pb-6 select-none">
+          <div class="inline-block mb-3 px-4 py-1 rounded-full bg-gradient-to-r from-amberGold to-warmGold text-white font-serif font-bold text-xl shadow-md border border-white">
+            ✨ 18 ✨
+          </div>
+
+          <div id="candlesContainer" class="flex justify-center items-end gap-5 sm:gap-7 relative z-20 mb-[-8px]"></div>
+
+          <div class="w-48 sm:w-56 h-16 mx-auto bg-gradient-to-b from-[#FCE7E9] to-[#F5CAC3] rounded-t-3xl border-x border-t border-white/80 shadow-inner relative z-10 flex items-center justify-center">
+            <div class="absolute -bottom-2.5 inset-x-2 flex justify-around pointer-events-none">
+              <span class="w-5 h-5 rounded-full bg-[#F5CAC3]"></span>
+              <span class="w-6 h-6 rounded-full bg-[#F5CAC3]"></span>
+              <span class="w-4 h-4 rounded-full bg-[#F5CAC3]"></span>
+              <span class="w-6 h-6 rounded-full bg-[#F5CAC3]"></span>
+              <span class="w-5 h-5 rounded-full bg-[#F5CAC3]"></span>
+            </div>
+            <span class="font-script text-2xl text-rosegoldDark mt-1">Kuchu ❤️</span>
+          </div>
+
+          <div class="w-64 sm:w-72 h-24 mx-auto bg-gradient-to-b from-[#FFF3E6] via-[#F9DFC8] to-[#F2C6A0] rounded-t-2xl rounded-b-xl border border-amberGold/35 shadow-md relative flex flex-col justify-between overflow-hidden">
+            <div class="flex justify-around items-center px-3 pt-3 opacity-85">
+              <span class="w-2 h-2 rounded-full bg-warmGold"></span>
+              <span class="w-2 h-2 rounded-full bg-rosegoldDark"></span>
+              <span class="w-2 h-2 rounded-full bg-warmGold"></span>
+              <span class="w-2 h-2 rounded-full bg-rosegoldDark"></span>
+              <span class="w-2 h-2 rounded-full bg-warmGold"></span>
+              <span class="w-2 h-2 rounded-full bg-rosegoldDark"></span>
+              <span class="w-2 h-2 rounded-full bg-warmGold"></span>
+            </div>
+            <div class="h-4 w-full bg-gradient-to-r from-rosegoldDark via-rosegold to-rosegoldDark opacity-90 mb-3"></div>
+          </div>
+
+          <div class="w-72 sm:w-80 h-3.5 mx-auto bg-gradient-to-r from-stone-200 via-white to-stone-200 rounded-full shadow-md border border-stone-200/80"></div>
+          <div class="w-24 h-5 mx-auto bg-gradient-to-b from-stone-200 to-stone-300 rounded-b-xl shadow-sm"></div>
+        </div>
+
+        <div id="wishCelebrationBox" class="hidden max-w-lg mx-auto mt-6 p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-blush/90 via-cream to-amberGold/25 border border-rosegold/45 shadow-md">
+          <p class="font-script text-3xl text-rosegoldDark mb-1">Happy 18th Birthday Meri Gudiya! 🌟</p>
+          <p class="text-sm sm:text-base text-deepPlum leading-relaxed">
+            Bhagwan kare meri <strong class="text-rosegoldDark">Kaju Katli</strong> aur <strong class="text-rosegoldDark">Chota Don</strong> ki har ek wish poori ho. Aap hamesha aise hi haste raho aur masti karte raho—main hamesha aapke saath hoon! ❤️
+          </p>
+        </div>
+
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <button
+            id="blowAllBtn"
+            type="button"
+            class="px-5 py-2.5 rounded-full bg-deepPlum text-white text-sm font-semibold hover:bg-rosegoldDark transition-colors shadow-sm active:scale-95"
+          >
+            💨 Saari Candles Bujhao
+          </button>
+          <button
+            id="relightBtn"
+            type="button"
+            class="px-5 py-2.5 rounded-full bg-white text-deepPlum border border-rosegold/35 text-sm font-semibold hover:bg-blush/60 transition-colors active:scale-95"
+          >
+            🔥 Phir Se Jalao
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. DIL SE PERSONAL LETTER -->
+    <section id="letter-section" class="scroll-mt-28">
+      <div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">Sirf Mere Dil Se</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-deepPlum">
+          Meri Gudiya Ke Liye Ek Chhota Sa Letter
+        </h2>
+        <p class="text-sm sm:text-base text-softCocoa">
+          Neeche is gift box pe tap karo—isme woh sab kuch likha hai jo main hamesha aapse kehna chahta hoon.
+        </p>
+      </div>
+
+      <div class="max-w-3xl mx-auto">
+        <div id="giftBoxStage" class="flex flex-col items-center justify-center">
+          <button
+            id="giftBoxBtn"
+            type="button"
+            aria-expanded="false"
+            class="group relative w-52 h-52 sm:w-60 sm:h-60 flex flex-col items-center justify-end focus:outline-none cursor-pointer transition-transform hover:scale-105 active:scale-95"
+          >
+            <span id="giftPromptBadge" class="absolute -top-3 px-4 py-1.5 rounded-full bg-white shadow-md border border-rosegold/35 text-xs font-bold text-rosegoldDark animate-bounce z-30">
+              Tap Karo Kuchu — Gift Kholo 🎁
+            </span>
+
+            <div class="gift-lid relative z-20 w-52 sm:w-56 flex flex-col items-center">
+              <div class="flex items-end justify-center -mb-2">
+                <div class="w-10 h-8 rounded-full border-4 border-amberGold bg-warmGold/30 -rotate-12"></div>
+                <div class="w-5 h-5 rounded-full bg-amberGold z-10 shadow-sm"></div>
+                <div class="w-10 h-8 rounded-full border-4 border-amberGold bg-warmGold/30 rotate-12"></div>
+              </div>
+              <div class="w-full h-10 rounded-xl bg-gradient-to-r from-rosegoldDark via-rosegold to-rosegoldDark shadow-md flex justify-center">
+                <div class="w-8 h-full bg-gradient-to-b from-amberGold to-warmGold"></div>
+              </div>
+            </div>
+
+            <div class="relative z-10 w-44 sm:w-48 h-32 sm:h-36 -mt-1 rounded-b-2xl bg-gradient-to-br from-[#F7D6DA] via-[#EAA8B2] to-[#D88C9A] shadow-xl border border-white/50 flex justify-center overflow-hidden">
+              <div class="w-8 h-full bg-gradient-to-b from-amberGold via-warmGold to-amberGold shadow-inner"></div>
+            </div>
+          </button>
+        </div>
+
+        <article
+          id="letterRevealCard"
+          class="hidden mt-6 glass-card rounded-[2rem] p-6 sm:p-12 border-2 border-rosegold/40 shadow-2xl relative overflow-hidden"
+        >
+          <div class="w-16 h-1 bg-gradient-to-r from-rosegoldDark to-amberGold rounded-full mb-6"></div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-6">
+            <span class="font-script text-3xl sm:text-4xl text-rosegoldDark">
+              Meri pyaari Kuchu, Meri Gudiya, Kaju Katli... ❤️
+            </span>
+            <span class="text-xs font-bold uppercase tracking-wider text-softCocoa bg-blush/80 px-3.5 py-1 rounded-full">
+              3 Dec 2008 • 18th Birthday
+            </span>
+          </div>
+
+          <div class="space-y-4 font-serif text-lg sm:text-xl text-deepPlum leading-relaxed">
+            <p>
+              Happy 18th Birthday meri <strong class="text-rosegoldDark">Laddu</strong>, meri <strong class="text-rosegoldDark">Gemini</strong>, meri <strong class="text-rosegoldDark">Dorami</strong>, aur mere ghar ki <strong class="text-rosegoldDark">Chota Don</strong>!
+            </p>
+            <p>
+              Jab main aapse pehli baar mila tha, tab mujhe bilkul bhi nahi pata tha ki main aapse itna attach ho jaunga... ki aap mere din aur mere dil ka ek aisa hissa ban jaoge ki jab tak aapse baat na ho, tab tak mera din hi achha nahi jaata.
+            </p>
+            <p>
+              Meri kabhi koi sagi behen nahi rahi, na hi mujhe pehle kabhi behen jaisa pyaar mila tha. Par aapse bas kuch hi time mein main itna attach ho gaya ki ab agar mujhe naraz hona hai toh woh bhi aapse, gussa karna hai toh woh bhi aapse, ladai karni hai toh woh bhi aapse, aur ek chhoti bacchi ki tarah pyaar karna hai toh woh bhi sirf aapse. Main aapki life ka ek aisa hissa banna chahta hoon jahan aapko kabhi bhi kuch soch kar na bolna pade.
+            </p>
+            <p>
+              Sach kahoon toh agar aap meri life mein nahi aate, toh mujhe kabhi pata hi nahi chalta ki asli aur pure pyaar kya hota hai. Mujhe ek aisi behen mili hai jo sirf meri behen nahi, meri poori zindagi hai—ek aisa hissa jisse main kabhi kho nahi sakta. Mujhe behen ke saath-saath ek best friend, ek gudiya, ek bacchi, aur ek natkhat betu mili hai jiske saath main sab kuch khul kar bol sakta hoon.
+            </p>
+            <p>
+              Aur kuch yaadein toh mere dil mein hamesha ke liye bas gayi hain... jaise jab aap meri godi mein sote ho, tab mujhe aisa lagta hai jaise poora time ruk sa gaya ho. Aur jab hum <strong class="text-rosegoldDark">Chandni Chowk</strong> gaye the aur aap mera haath pakad kar chal rahe the, woh pal aisa tha ki main sach mein ro sakta tha (<em>I could literally cry</em>). Ho sakta hai aapke liye yeh chhoti-chhoti cheezein hon aur aapko shayad dhyan bhi na ho, par mere dil ke ek aise kone mein hain jahan se inhe koi kabhi nahi nikal sakta.
+            </p>
+            <p>
+              Jab aap masti karte ho, khul kar haste ho, toh bas yahi lagta hai ki kaash waqt yahin tham jaye aur poori duniya ruk jaye. Aaj aap 18 ke ho gaye ho, par mere liye aap hamesha meri wahi chhoti si natkhat betu aur gudiya rahoge. Hamesha khush rehna, main har kadam pe aapke saath khada hoon.
+            </p>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-rosegold/25 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-sm text-softCocoa font-medium">Hamesha aapka, sirf aapka,</p>
+              <p class="font-script text-3xl text-deepPlum mt-0.5">Tumhara Bhai, Sambhav ❤️</p>
+            </div>
+            <button
+              id="closeLetterBtn"
+              type="button"
+              class="self-start sm:self-auto px-4 py-2 rounded-full text-xs font-semibold bg-white hover:bg-blush text-rosegoldDark border border-rosegold/35 transition-colors active:scale-95"
+            >
+              🎁 Gift Phir Se Pack Karo
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4. 20 UNIQUE PHOTOS GALLERY & SCRAPBOOK -->
+    <section id="gallery-section" class="scroll-mt-28 space-y-8">
+      <div class="text-center max-w-2xl mx-auto space-y-2">
+        <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">Meri Gudiya Ki 20 Khubsurat Yaadein</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-deepPlum">
+          Har Photo Mein Ek Nayi Muskurahat
+        </h2>
+        <p class="text-sm sm:text-base text-softCocoa">
+          Kisi bhi photo pe click karke bada dekho, ya neeche se aur photos add kar sakte ho! 📸
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+        <button type="button" data-filter="all" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-deepPlum text-white shadow-sm transition-all">
+          ✨ Saari Yaadein (<span id="totalPhotoCount">20</span>)
+        </button>
+        <button type="button" data-filter="desi" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/90 text-deepPlum border border-rosegold/30 hover:bg-blush/70 transition-all">
+          🌸 Desi Queen
+        </button>
+        <button type="button" data-filter="cute" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/90 text-deepPlum border border-rosegold/30 hover:bg-blush/70 transition-all">
+          🐼 Cute & Natkhat
+        </button>
+        <button type="button" data-filter="saree" class="gallery-filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-white/90 text-deepPlum border border-rosegold/30 hover:bg-blush/70 transition-all">
+          💫 Saree Elegance
+        </button>
+
+        <label class="cursor-pointer px-4 py-2 rounded-full text-xs sm:text-sm font-bold bg-gradient-to-r from-rosegoldDark to-warmGold text-white shadow-sm hover:opacity-95 transition-all active:scale-95">
+          ➕ Aur Photos Add Karo
+          <input id="addMorePhotosInput" type="file" accept="image/*" multiple class="hidden" />
+        </label>
+      </div>
+
+      <div id="photosGrid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6"></div>
+    </section>
+
+    <!-- 5. 7 PYARE NAAM FLIP CARDS -->
+    <section id="cards-section" class="scroll-mt-28">
+      <div class="text-center max-w-2xl mx-auto space-y-2 mb-10">
+        <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">7 Nicknames • 7 Ehsaas</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-deepPlum">
+          Har Ek Naam Ke Peeche Mera Pyaar
+        </h2>
+        <p class="text-sm sm:text-base text-softCocoa">
+          Har card pe tap karo aur dekho maine aapka yeh naam kyu rakha hai! ↻
+        </p>
+      </div>
+
+      <div id="nicknameCardsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </section>
+
+    <!-- 6. INTERACTIVE WISH WALL -->
+    <section id="wishwall-section" class="scroll-mt-28">
+      <div class="glass-card rounded-[2rem] p-6 sm:p-10">
+        <div class="text-center max-w-xl mx-auto mb-8">
+          <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">Birthday Blessings</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-deepPlum mt-1">
+            Meri Gudiya Ki Wish Wall 💌
+          </h2>
+          <p class="text-sm text-softCocoa mt-1">
+            Yahan aapke liye special wishes likhi hain—aur aap ya koi bhi aur naya wish add kar sakta hai!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <form id="wishForm" class="lg:col-span-5 space-y-3.5 bg-white/75 p-5 rounded-2xl border border-rosegold/25">
+            <h3 class="font-serif text-2xl font-bold text-deepPlum">Naya Wish Likho ✨</h3>
+            <div>
+              <label for="senderName" class="block text-xs font-bold uppercase tracking-wider text-softCocoa mb-1">
+                Aapka Naam
+              </label>
+              <input
+                id="senderName"
+                type="text"
+                maxlength="40"
+                placeholder="Jaise: Sambhav, Mummy, Papa..."
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/30 text-sm text-deepPlum focus:outline-none focus:ring-2 focus:ring-rosegold"
+                required
+              />
+            </div>
+
+            <div>
+              <label for="nicknameSelect" class="block text-xs font-bold uppercase tracking-wider text-softCocoa mb-1">
+                Kaunsa Pyara Naam?
+              </label>
+              <select
+                id="nicknameSelect"
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/30 text-sm text-deepPlum focus:outline-none focus:ring-2 focus:ring-rosegold"
+              >
+                <option value="Meri Gudiya 🧸">Meri Gudiya 🧸</option>
+                <option value="Kuchu 💖">Kuchu 💖</option>
+                <option value="Kaju Katli 🍬">Kaju Katli 🍬</option>
+                <option value="Meri Laddu 🟡">Meri Laddu 🟡</option>
+                <option value="Meri Gemini ♊">Meri Gemini ♊</option>
+                <option value="Dorami 🎀">Dorami 🎀</option>
+                <option value="Chota Don 👑">Chota Don 👑</option>
+              </select>
+            </div>
+
+            <div>
+              <label for="wishMessage" class="block text-xs font-bold uppercase tracking-wider text-softCocoa mb-1">
+                Dil Ki Baat / Wish
+              </label>
+              <textarea
+                id="wishMessage"
+                rows="3"
+                maxlength="260"
+                placeholder="Apni wish yahan likho..."
+                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-rosegold/30 text-sm text-deepPlum focus:outline-none focus:ring-2 focus:ring-rosegold resize-none"
+                required
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full py-3 rounded-xl bg-gradient-to-r from-rosegoldDark to-warmGold text-white font-bold text-sm shadow-md hover:opacity-95 transition-all active:scale-95"
+            >
+              💖 Wish Wall Pe Pin Karo
+            </button>
+          </form>
+
+          <div class="lg:col-span-7 space-y-3.5">
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-widest text-rosegoldDark">
+                Pinned Wishes (<span id="wishCount">3</span>)
+              </span>
+              <span class="text-xs text-softCocoa">Heart pe tap karke like karo ❤️</span>
+            </div>
+            <div id="wishesList" class="space-y-3 max-h-[410px] overflow-y-auto pr-1"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="relative z-10 border-t border-rosegold/25 bg-white/70 backdrop-blur-sm py-8 px-4 text-center">
+    <p class="font-script text-2xl sm:text-3xl text-rosegoldDark">
+      Happy 18th Birthday Meri Gudiya, Meri Kuchu, Meri Chota Don! ❤️
+    </p>
+    <p class="text-xs sm:text-sm text-softCocoa mt-1">
+      Sirf mere dil se likha gaya • <strong class="text-deepPlum">Tumhara Bhai, Sambhav</strong> • 3 December 2008
+    </p>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div
+    id="photoLightbox"
+    role="dialog"
+    aria-modal="true"
+    class="fixed inset-0 z-50 hidden bg-deepPlum/90 backdrop-blur-md flex items-center justify-center p-4"
+  >
+    <div class="relative max-w-2xl w-full bg-cream rounded-3xl overflow-hidden shadow-2xl border border-rosegold/40">
+      <div class="absolute top-3 right-3 z-20 flex items-center gap-2">
+        <button
+          id="lightboxRotateBtn"
+          type="button"
+          class="w-10 h-10 rounded-full bg-white/90 hover:bg-blush text-deepPlum font-bold text-base shadow-md flex items-center justify-center transition-transform active:scale-95"
+          title="Photo Rotate Karo"
+          aria-label="Rotate Photo"
+        >
+          🔄
+        </button>
+        <button
+          id="lightboxCloseBtn"
+          type="button"
+          class="w-10 h-10 rounded-full bg-white/90 hover:bg-blush text-deepPlum font-bold text-lg shadow-md flex items-center justify-center transition-transform active:scale-95"
+          aria-label="Close"
+        >
+          ✕
+        </button>
+      </div>
+
+      <div class="relative bg-stone-900 aspect-[4/3] sm:aspect-[16/11] flex items-center justify-center overflow-hidden">
+        <img id="lightboxImg" src="" alt="Khushboo Memory" class="max-h-full max-w-full object-contain transition-transform duration-300" />
+
+        <button
+          id="lightboxPrevBtn"
+          type="button"
+          class="absolute left-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-deepPlum font-bold shadow-md flex items-center justify-center active:scale-95"
+          aria-label="Previous Photo"
+        >
+          ‹
+        </button>
+        <button
+          id="lightboxNextBtn"
+          type="button"
+          class="absolute right-3 top-1/2 -translate-y-1/2 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-deepPlum font-bold shadow-md flex items-center justify-center active:scale-95"
+          aria-label="Next Photo"
+        >
+          ›
+        </button>
+      </div>
+
+      <div class="p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-2 bg-cream">
+        <div>
+          <span id="lightboxBadge" class="inline-block px-3 py-0.5 rounded-full bg-blush text-rosegoldDark text-xs font-bold mb-1">
+            Meri Gudiya
+          </span>
+          <p id="lightboxCaption" class="font-serif text-xl font-bold text-deepPlum">
+            Caption
+          </p>
+        </div>
+        <span id="lightboxCounter" class="text-xs font-bold text-softCocoa">1 / 20</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div
+    id="toastBanner"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-deepPlum text-white text-xs sm:text-sm font-semibold shadow-xl opacity-0 pointer-events-none transition-all duration-300 translate-y-3"
+  >
+    Notification
+  </div>
+
+  <!-- COMPLETE APPLICATION SCRIPT -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      /* =========================================================================
+         1. TOAST & CONFETTI SYSTEM
+         ========================================================================= */
+      const toastBanner = document.getElementById('toastBanner');
+      let toastTimer = null;
+      function showToast(msg) {
+        toastBanner.textContent = msg;
+        toastBanner.classList.remove('opacity-0', 'translate-y-3');
+        toastBanner.classList.add('opacity-100', 'translate-y-0');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => {
+          toastBanner.classList.add('opacity-0', 'translate-y-3');
+          toastBanner.classList.remove('opacity-100', 'translate-y-0');
+        }, 2800);
+      }
+
+      const canvas = document.getElementById('celebrationCanvas');
+      const ctx = canvas.getContext('2d');
+      let particles = [];
+      let animRunning = false;
+
+      function resizeCanvas() {
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener('resize', resizeCanvas);
+      resizeCanvas();
+
+      function launchConfetti(cx = window.innerWidth / 2, cy = window.innerHeight * 0.35, count = 110) {
+        const colors = ['#D88C9A', '#B56576', '#E8A87C', '#FFD166', '#FF6B9D', '#A29BFE'];
+        for (let i = 0; i < count; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = 3 + Math.random() * 9;
+          particles.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 3,
+            size: 6 + Math.random() * 6,
+            color: colors[Math.floor(Math.random() * colors.length)],
+            rot: Math.random() * 360,
+            vrot: -6 + Math.random() * 12,
+            life: 110 + Math.random() * 50,
+          });
+        }
+        if (!animRunning) {
+          animRunning = true;
+          requestAnimationFrame(tickConfetti);
+        }
+      }
+
+      function tickConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        particles.forEach((p) => {
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += 0.22;
+          p.rot += p.vrot;
+          p.life--;
+          ctx.save();
+          ctx.translate(p.x, p.y);
+          ctx.rotate((p.rot * Math.PI) / 180);
+          ctx.fillStyle = p.color;
+          ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+          ctx.restore();
+        });
+        particles = particles.filter((p) => p.life > 0 && p.y < canvas.height + 40);
+        if (particles.length > 0) {
+          requestAnimationFrame(tickConfetti);
+        } else {
+          animRunning = false;
+          ctx.clearRect(0, 0, canvas.width, canvas.height);
+        }
+      }
+
+      document.getElementById('confettiBlastBtn').addEventListener('click', () => {
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.3, 140);
+        showToast('🎉 Happy 18th Birthday Meri Gudiya Khushboo!');
+      });
+
+      /* =========================================================================
+         2. WELCOME SURPRISE CURTAIN + THE UNTAMED FLUTE CONTINUOUS LOOP
+         ========================================================================= */
+      const untamedAudio = document.getElementById('untamedAudio');
+      const musicPlayBtn = document.getElementById('musicPlayBtn');
+      const musicBtnText = document.getElementById('musicBtnText');
+      const eqVisualizer = document.getElementById('eqVisualizer');
+      const welcomeCurtain = document.getElementById('welcomeCurtain');
+      const openSurpriseBtn = document.getElementById('openSurpriseBtn');
+      let isPlaying = false;
+
+      function startMusic() {
+        untamedAudio.play().then(() => {
+          isPlaying = true;
+          musicPlayBtn.setAttribute('aria-pressed', 'true');
+          eqVisualizer.classList.add('eq-playing');
+          musicBtnText.textContent = '⏸️ The Untamed Flute';
+        }).catch(() => {});
+      }
+
+      function stopMusic() {
+        untamedAudio.pause();
+        isPlaying = false;
+        musicPlayBtn.setAttribute('aria-pressed', 'false');
+        eqVisualizer.classList.remove('eq-playing');
+        musicBtnText.textContent = '▶️ The Untamed Flute';
+      }
+
+      // Open Surprise button unlocks audio immediately & launches confetti
+      openSurpriseBtn.addEventListener('click', () => {
+        startMusic();
+        welcomeCurtain.style.opacity = '0';
+        welcomeCurtain.style.pointerEvents = 'none';
+        setTimeout(() => {
+          welcomeCurtain.style.display = 'none';
+        }, 700);
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.35, 160);
+        showToast('🎶 Happy 18th Birthday Meri Gudiya Khushboo! ✨');
+      });
+
+      musicPlayBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (isPlaying) {
+          stopMusic();
+          showToast('⏸️ Flute paused');
+        } else {
+          startMusic();
+          showToast('🎶 Playing: The Untamed Flute ✨');
+        }
+      });
+
+      function playChime() {
+        if (!isPlaying) startMusic();
+      }
+
+      /* =========================================================================
+         3. 18TH BIRTHDAY COUNTDOWN / CELEBRATION MODE TOGGLE
+         ========================================================================= */
+      const toggleMidnightPreviewBtn = document.getElementById('toggleMidnightPreviewBtn');
+      const countdownHeading = document.getElementById('countdownHeading');
+      const countdownSubtext = document.getElementById('countdownSubtext');
+      const cdDays = document.getElementById('cd-days');
+      const cdHours = document.getElementById('cd-hours');
+      const cdMins = document.getElementById('cd-mins');
+      const cdSecs = document.getElementById('cd-secs');
+      let celebrationMode = true;
+
+      toggleMidnightPreviewBtn.addEventListener('click', () => {
+        celebrationMode = !celebrationMode;
+        if (celebrationMode) {
+          countdownHeading.textContent = '🎉 Happy 18th Birthday Celebration Mode!';
+          cdDays.textContent = '18';
+          cdHours.textContent = '03';
+          cdMins.textContent = '12';
+          cdSecs.textContent = '❤️';
+          countdownSubtext.textContent = 'Aaj meri Laddu 18 saal ki ho gayi hai! Bhagwan kare aapki har khushi dugni hoti rahe! 🌸';
+          launchConfetti(window.innerWidth / 2, window.innerHeight * 0.25, 90);
+        } else {
+          countdownHeading.textContent = '⏳ Born on 3rd December 2008';
+          cdDays.textContent = '18';
+          cdHours.textContent = '216';
+          cdMins.textContent = '6574';
+          cdSecs.textContent = '✨';
+          countdownSubtext.textContent = '18 saal, 216 mahine, 6,574 din—jab se meri Gudiya ne is duniya ko roshan kiya hai!';
+        }
+      });
+
+      /* =========================================================================
+         4. INTERACTIVE 5-CANDLE 18TH BIRTHDAY CAKE
+         ========================================================================= */
+      const candlesContainer = document.getElementById('candlesContainer');
+      const cakeInstruction = document.getElementById('cakeInstruction');
+      const wishCelebrationBox = document.getElementById('wishCelebrationBox');
+      const blowAllBtn = document.getElementById('blowAllBtn');
+      const relightBtn = document.getElementById('relightBtn');
+
+      const candleCount = 5;
+      function buildCandles() {
+        candlesContainer.innerHTML = '';
+        for (let i = 0; i < candleCount; i++) {
+          const c = document.createElement('button');
+          c.type = 'button';
+          c.className = 'candle-item relative w-3.5 h-12 rounded-t-md bg-gradient-to-b from-white via-blush to-rosegold shadow-sm cursor-pointer focus:outline-none';
+          c.setAttribute('aria-label', `Candle ${i + 1}`);
+          c.innerHTML = `
+            <span class="flame flame-active absolute -top-5 left-1/2 w-3.5 h-5 rounded-full bg-gradient-to-t from-orange-500 via-amber-400 to-yellow-100"></span>
+            <span class="smoke hidden absolute -top-4 left-1/2 w-3 h-3 rounded-full bg-stone-300/80 blur-[2px]"></span>
+          `;
+          c.addEventListener('click', () => blowSingleCandle(c));
+          candlesContainer.appendChild(c);
+        }
+      }
+
+      function blowSingleCandle(candleEl) {
+        const flame = candleEl.querySelector('.flame');
+        const smoke = candleEl.querySelector('.smoke');
+        if (flame.classList.contains('hidden')) return;
+        flame.classList.add('hidden');
+        flame.classList.remove('flame-active');
+        smoke.classList.remove('hidden');
+        smoke.classList.add('smoke-puff');
+        playChime();
+
+        const litLeft = candlesContainer.querySelectorAll('.flame:not(.hidden)').length;
+        if (litLeft === 0) {
+          cakeInstruction.textContent = '🥳 Saari candles bujh gayi! Happy 18th Birthday meri Gudiya!';
+          wishCelebrationBox.classList.remove('hidden');
+          launchConfetti(window.innerWidth / 2, window.innerHeight * 0.45, 150);
+          startMusic();
+        }
+      }
+
+      blowAllBtn.addEventListener('click', () => {
+        candlesContainer.querySelectorAll('.candle-item').forEach((c) => blowSingleCandle(c));
+      });
+
+      relightBtn.addEventListener('click', () => {
+        buildCandles();
+        wishCelebrationBox.classList.add('hidden');
+        cakeInstruction.textContent = 'Har ek candle pe tap karke unhe bujhao (ya neeche button dabao)—aur apni 18th birthday ki wish maango! ✨';
+      });
+
+      buildCandles();
+
+      /* =========================================================================
+         5. INTERACTIVE GIFT BOX & FULL HEARTFELT LETTER REVEAL
+         ========================================================================= */
+      const giftBoxBtn = document.getElementById('giftBoxBtn');
+      const giftBoxStage = document.getElementById('giftBoxStage');
+      const letterRevealCard = document.getElementById('letterRevealCard');
+      const closeLetterBtn = document.getElementById('closeLetterBtn');
+
+      giftBoxBtn.addEventListener('click', () => {
+        giftBoxBtn.classList.add('gift-opened');
+        giftBoxBtn.setAttribute('aria-expanded', 'true');
+        startMusic();
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.4, 120);
+        setTimeout(() => {
+          giftBoxStage.classList.add('hidden');
+          letterRevealCard.classList.remove('hidden');
+          letterRevealCard.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }, 480);
+      });
+
+      closeLetterBtn.addEventListener('click', () => {
+        letterRevealCard.classList.add('hidden');
+        giftBoxStage.classList.remove('hidden');
+        giftBoxBtn.classList.remove('gift-opened');
+        giftBoxBtn.setAttribute('aria-expanded', 'false');
+      });
+
+      /* =========================================================================
+         6. 20 PHOTOS GALLERY — MAPPED EXACTLY TO YOUR 1.JPG THROUGH 20.JPG ORDER
+         ========================================================================= */
+      const ROTATION_STORAGE_KEY = 'khushboo_photo_rotations_v2';
+      let savedRotations = {};
+      try {
+        savedRotations = JSON.parse(localStorage.getItem(ROTATION_STORAGE_KEY) || '{}');
+      } catch (e) {
+        savedRotations = {};
+      }
+
+      function saveRotations() {
+        try {
+          localStorage.setItem(ROTATION_STORAGE_KEY, JSON.stringify(savedRotations));
+        } catch (e) {}
+      }
+
+      function getCandidatePaths(num) {
+        return [
+          `${num}.jpg`,
+          `${num}.jpeg`,
+          `${num}.png`,
+          `${num}.webp`,
+          `1 (${num}).jpg`,
+          `photos/${num}.jpg`
+        ];
+      }
+
+      let galleryPhotos = [
+        { id: 'p1',  num: 1,  category: 'saree', badge: 'Queen Vibes 👑',     caption: 'Laal saree mein bilkul queen lag rahi ho meri Kuchu!', defaultRot: 0 },
+        { id: 'p2',  num: 2,  category: 'desi',  badge: 'Chota Don 👑',       caption: 'Mud kar dekhne ka yeh swag hi alag hai mere ghar ki Chota Don!', defaultRot: 0 },
+        { id: 'p3',  num: 3,  category: 'desi',  badge: 'Meri Gudiya 🦚',     caption: 'Mor pankh ke peeche chhupi hui meri natkhat betu!', defaultRot: 0 },
+        { id: 'p4',  num: 4,  category: 'cute',  badge: 'Dorami 🎀',          caption: 'Hello Kitty filter ke saath meri sabse pyari chhoti bacchi!', defaultRot: 0 },
+        { id: 'p5',  num: 5,  category: 'cute',  badge: 'Kuchu 💖',           caption: 'Dil wale filter aur aapki is pyari muskurahat pe sab fida!', defaultRot: 0 },
+        { id: 'p6',  num: 6,  category: 'desi',  badge: 'Kaju Katli 🍬',      caption: 'Meri Kaju Katli ki yeh pyari si muskurahat mera poora din bana deti hai.', defaultRot: 0 },
+        { id: 'p7',  num: 7,  category: 'cute',  badge: 'Meri Laddu 🟡',      caption: 'Badi-badi aankhein aur natkhat andaaz—meri jaan!', defaultRot: 0 },
+        { id: 'p8',  num: 8,  category: 'cute',  badge: 'Meri Gudiya 🌸',     caption: 'Baalon mein nanha sa phool—bilkul ek chhoti si gudiya jaisi!', defaultRot: 0 },
+        { id: 'p9',  num: 9,  category: 'saree', badge: 'Meri Gemini ♊',     caption: 'Teal saree mein poori grace aur elegance—meri Gemini!', defaultRot: 0 },
+        { id: 'p10', num: 10, category: 'saree', badge: 'Classic Beauty 🖤',  caption: 'Black & white mein bhi aapka noor sabse alag chamakta hai!', defaultRot: 0 },
+        { id: 'p11', num: 11, category: 'cute',  badge: 'Dorami & Hamster 🐹', caption: 'Chashme aur peace sign ke saath bilkul same-to-same hamster twinning!', defaultRot: 0 },
+        { id: 'p12', num: 12, category: 'desi',  badge: 'Kaju Katli 💜',      caption: 'Purple suit aur yeh curly baal—meri Kaju Katli sabse pyaari!', defaultRot: 0 },
+        { id: 'p13', num: 13, category: 'desi',  badge: 'Meri Gudiya 🧸',     caption: 'Ekdam pari jaisi lag rahi ho is pink anarkali mein, meri Gudiya!', defaultRot: 0 },
+        { id: 'p14', num: 14, category: 'cute',  badge: 'Dorami 🎀',          caption: 'Aapki yeh masoom si smile poora din bana deti hai!', defaultRot: 0 },
+        { id: 'p15', num: 15, category: 'saree', badge: 'Royal Look ❤️',      caption: 'Maroon saree mein bilkul classy aur royal andaaz!', defaultRot: 0 },
+        { id: 'p16', num: 16, category: 'desi',  badge: 'Kuchu 💖',           caption: 'Choti wali is pyari si photo mein dil jeet liya!', defaultRot: 0 },
+        { id: 'p17', num: 17, category: 'cute',  badge: 'Meri Laddu 😊',      caption: 'Yeh cute si masti aur aankhein—bilkul meri Dorami lagti ho!', defaultRot: 270 },
+        { id: 'p18', num: 18, category: 'cute',  badge: 'Chota Don 🥸',       caption: 'Pink cap, chashma aur mooch—mere ghar ki sabse cute detective!', defaultRot: 90 },
+        { id: 'p19', num: 19, category: 'cute',  badge: 'Laal Phool 🌹',      caption: 'Kaan ke peeche laal phool aur yeh masoom si hasi—time ruk sa jaata hai.', defaultRot: 0 },
+        { id: 'p20', num: 20, category: 'desi',  badge: 'Meri Gemini ✨',     caption: 'Maang tikka aur jhumke—meri Gemini jab taiyaar hoti hai toh nazar nahi hat-ti.', defaultRot: 0 },
+      ].map((item) => ({
+        ...item,
+        candidates: getCandidatePaths(item.num),
+        resolvedSrc: `${item.num}.jpg`,
+        rotation: savedRotations[item.id] !== undefined ? savedRotations[item.id] : item.defaultRot,
+      }));
+
+      const photosGrid = document.getElementById('photosGrid');
+      const totalPhotoCount = document.getElementById('totalPhotoCount');
+      const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+      const addMorePhotosInput = document.getElementById('addMorePhotosInput');
+
+      let activeFilter = 'all';
+      let currentFilteredList = [...galleryPhotos];
+      let lightboxIndex = 0;
+
+      function getRotationClass(deg) {
+        if (deg === 90) return 'rot-90';
+        if (deg === 180) return 'rot-180';
+        if (deg === 270) return 'rot-270';
+        return '';
+      }
+
+      function renderGallery() {
+        totalPhotoCount.textContent = galleryPhotos.length;
+        currentFilteredList = activeFilter === 'all'
+          ? galleryPhotos
+          : galleryPhotos.filter((p) => p.category === activeFilter);
+
+        photosGrid.innerHTML = '';
+
+        currentFilteredList.forEach((photo, index) => {
+          const card = document.createElement('div');
+          card.className = 'group bg-white p-2.5 sm:p-3 pb-4 rounded-2xl shadow-md border border-rosegold/25 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer flex flex-col justify-between';
+
+          const rotClass = getRotationClass(photo.rotation);
+
+          card.innerHTML = `
+            <div>
+              <div class="relative aspect-[3/4] rounded-xl overflow-hidden bg-blush/50 mb-2.5 flex items-center justify-center">
+                <img
+                  src="${photo.resolvedSrc}"
+                  alt="${photo.caption}"
+                  loading="lazy"
+                  class="gallery-photo-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 ${rotClass}"
+                />
+                <span class="absolute top-2 left-2 px-2.5 py-0.5 rounded-full bg-white/90 backdrop-blur-xs text-[10px] sm:text-[11px] font-bold text-rosegoldDark shadow-xs z-10">
+                  ${photo.badge}
+                </span>
+                <button
+                  type="button"
+                  class="rotate-card-btn absolute top-2 right-2 w-7 h-7 rounded-full bg-white/90 hover:bg-blush text-deepPlum text-xs font-bold shadow-sm flex items-center justify-center z-10 transition-transform active:scale-90"
+                  title="Photo Rotate Karo"
+                  aria-label="Rotate Photo"
+                >
+                  🔄
+                </button>
+              </div>
+              <p class="text-xs sm:text-sm font-medium text-deepPlum line-clamp-2 leading-snug">
+                ${photo.caption}
+              </p>
+            </div>
+            <div class="mt-2 pt-2 border-t border-rosegold/15 flex items-center justify-between text-[10px] font-semibold text-softCocoa">
+              <span>#${photo.num || index + 1} • Tap to zoom 🔍</span>
+              <span>❤️</span>
+            </div>
+          `;
+
+          const imgEl = card.querySelector('.gallery-photo-img');
+          let attemptIndex = 0;
+          imgEl.addEventListener('load', () => {
+            photo.resolvedSrc = imgEl.src;
+          });
+          imgEl.addEventListener('error', () => {
+            attemptIndex++;
+            if (photo.candidates && attemptIndex < photo.candidates.length) {
+              imgEl.src = photo.candidates[attemptIndex];
+            } else {
+              const label = encodeURIComponent(`Memory #${photo.num || index + 1}`);
+              const fallbackUrl = `https://placehold.co/450x600/FCE7E9/B56576?text=${label}`;
+              photo.resolvedSrc = fallbackUrl;
+              imgEl.src = fallbackUrl;
+            }
+          });
+
+          const rotateBtn = card.querySelector('.rotate-card-btn');
+          rotateBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            photo.rotation = ((photo.rotation || 0) + 90) % 360;
+            savedRotations[photo.id] = photo.rotation;
+            saveRotations();
+            imgEl.className = `gallery-photo-img w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 ${getRotationClass(photo.rotation)}`;
+            showToast('🔄 Photo rotate ho gayi!');
+          });
+
+          card.addEventListener('click', () => openLightbox(index));
+          photosGrid.appendChild(card);
+        });
+      }
+
+      filterButtons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeFilter = btn.getAttribute('data-filter');
+          filterButtons.forEach((b) => {
+            b.classList.remove('bg-deepPlum', 'text-white');
+            b.classList.add('bg-white/90', 'text-deepPlum');
+          });
+          btn.classList.remove('bg-white/90', 'text-deepPlum');
+          btn.classList.add('bg-deepPlum', 'text-white');
+          renderGallery();
+        });
+      });
+
+      addMorePhotosInput.addEventListener('change', (e) => {
+        const files = Array.from(e.target.files || []);
+        if (!files.length) return;
+
+        files.forEach((file, idx) => {
+          const url = URL.createObjectURL(file);
+          const nextNum = galleryPhotos.length + 1;
+          galleryPhotos.unshift({
+            id: `custom_${Date.now()}_${idx}`,
+            num: nextNum,
+            category: 'cute',
+            badge: 'Nayi Yaad ✨',
+            caption: 'Meri Gudiya ki ek aur khubsurat photo! ❤️',
+            candidates: [url],
+            resolvedSrc: url,
+            rotation: 0,
+          });
+        });
+
+        activeFilter = 'all';
+        renderGallery();
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.4, 70);
+        showToast(`📸 ${files.length} nayi photo add ho gayi!`);
+        e.target.value = '';
+      });
+
+      const photoLightbox = document.getElementById('photoLightbox');
+      const lightboxImg = document.getElementById('lightboxImg');
+      const lightboxBadge = document.getElementById('lightboxBadge');
+      const lightboxCaption = document.getElementById('lightboxCaption');
+      const lightboxCounter = document.getElementById('lightboxCounter');
+      const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
+      const lightboxRotateBtn = document.getElementById('lightboxRotateBtn');
+      const lightboxPrevBtn = document.getElementById('lightboxPrevBtn');
+      const lightboxNextBtn = document.getElementById('lightboxNextBtn');
+
+      function updateLightboxContent() {
+        const item = currentFilteredList[lightboxIndex];
+        if (!item) return;
+        lightboxImg.src = item.resolvedSrc;
+        lightboxImg.style.transform = `rotate(${item.rotation || 0}deg)`;
+        lightboxBadge.textContent = item.badge;
+        lightboxCaption.textContent = item.caption;
+        lightboxCounter.textContent = `${lightboxIndex + 1} / ${currentFilteredList.length}`;
+      }
+
+      function openLightbox(idx) {
+        lightboxIndex = idx;
+        updateLightboxContent();
+        photoLightbox.classList.remove('hidden');
+        playChime();
+      }
+
+      function closeLightbox() {
+        photoLightbox.classList.add('hidden');
+      }
+
+      lightboxRotateBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const item = currentFilteredList[lightboxIndex];
+        if (!item) return;
+        item.rotation = ((item.rotation || 0) + 90) % 360;
+        savedRotations[item.id] = item.rotation;
+        saveRotations();
+        updateLightboxContent();
+        renderGallery();
+      });
+
+      lightboxCloseBtn.addEventListener('click', closeLightbox);
+      photoLightbox.addEventListener('click', (e) => {
+        if (e.target === photoLightbox) closeLightbox();
+      });
+
+      lightboxPrevBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        lightboxIndex = (lightboxIndex - 1 + currentFilteredList.length) % currentFilteredList.length;
+        updateLightboxContent();
+      });
+
+      lightboxNextBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        lightboxIndex = (lightboxIndex + 1) % currentFilteredList.length;
+        updateLightboxContent();
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (photoLightbox.classList.contains('hidden')) return;
+        if (e.key === 'Escape') closeLightbox();
+        if (e.key === 'ArrowLeft') lightboxPrevBtn.click();
+        if (e.key === 'ArrowRight') lightboxNextBtn.click();
+      });
+
+      renderGallery();
+
+      /* =========================================================================
+         7. 7 NICKNAMES INTERACTIVE 3D FLIP CARDS
+         ========================================================================= */
+      const nicknameCardsData = [
+        {
+          icon: '💖',
+          nickname: 'Kuchu',
+          subtitle: 'Mera Din Aur Mera Dil',
+          message: 'Jab tak meri Kuchu se baat nahi hoti, tab tak mera din hi poora nahi hota. Aap mere dil ka sabse zaroori hissa ho.',
+        },
+        {
+          icon: '🧸',
+          nickname: 'Meri Gudiya',
+          subtitle: 'Sabse Masoom & Pyari',
+          message: 'Mujhe kabhi sagi behen nahi mili thi, par jab aap meri godi mein sote ho toh lagta hai meri poori duniya meri baahon mein hai.',
+        },
+        {
+          icon: '🍬',
+          nickname: 'Kaju Katli',
+          subtitle: 'Sabse Meethi Muskurahat',
+          message: 'Kaju Katli se bhi zyada meethi hai aapki baatein aur hasi. Jab aap haste ho toh lagta hai bas waqt yahin tham jaye.',
+        },
+        {
+          icon: '🟡',
+          nickname: 'Meri Laddu',
+          subtitle: 'Chhoti Bacchi Jaisa Pyaar',
+          message: 'Aapko ek chhoti bacchi ki tarah pamper karna aur aapke saare nakhre uthana mujhe duniya mein sabse zyada pasand hai.',
+        },
+        {
+          icon: '♊',
+          nickname: 'Meri Gemini',
+          subtitle: 'Meri Best Friend & Dost',
+          message: 'Behen ke saath-saath aap meri sabse achhi dost ho—jiske saamne mujhe kabhi kuch soch kar nahi bolna padta.',
+        },
+        {
+          icon: '🎀',
+          nickname: 'Dorami',
+          subtitle: 'Meri Natkhat Betu',
+          message: 'Bilkul Dorami ki tarah cute aur thodi si natkhat! Aapki masti aur shararat ke bina meri life adhoori hai.',
+        },
+        {
+          icon: '👑',
+          nickname: 'Chota Don',
+          subtitle: 'Gussa, Ladai & Asli Pyaar',
+          message: 'Naraz hona hai toh bhi aapse, ladai karni hai toh bhi aapse—kyunki meri Chota Don hi meri asli zindagi hai!',
+        },
+      ];
+
+      const nicknameCardsGrid = document.getElementById('nicknameCardsGrid');
+      nicknameCardsData.forEach((item, idx) => {
+        const wrapper = document.createElement('div');
+        wrapper.className = `perspective-1000 h-64 cursor-pointer group ${idx === 6 ? 'sm:col-span-2 lg:col-span-1 lg:col-start-2' : ''}`;
+        wrapper.setAttribute('role', 'button');
+        wrapper.setAttribute('tabindex', '0');
+
+        wrapper.innerHTML = `
+          <div class="flip-inner preserve-3d relative w-full h-full rounded-3xl shadow-md">
+            <div class="backface-hidden absolute inset-0 glass-card rounded-3xl p-6 flex flex-col justify-between items-center text-center border border-rosegold/35 group-hover:border-rosegoldDark/60 transition-colors">
+              <div class="w-full flex justify-between items-center text-[11px] font-bold tracking-wider text-rosegoldDark/80">
+                <span>NAAM #0${idx + 1}</span>
+                <span>TAP KARO ↻</span>
+              </div>
+              <div class="space-y-1.5">
+                <div class="text-4xl mb-1">${item.icon}</div>
+                <h3 class="font-serif text-3xl font-bold text-deepPlum">${item.nickname}</h3>
+                <p class="text-xs font-semibold text-softCocoa">${item.subtitle}</p>
+              </div>
+              <div class="w-12 h-1 rounded-full bg-gradient-to-r from-rosegoldDark to-amberGold"></div>
+            </div>
+
+            <div class="backface-hidden rotate-y-180 absolute inset-0 rounded-3xl p-6 bg-gradient-to-br from-rosegoldDark via-[#8E4A5A] to-deepPlum text-white flex flex-col justify-center items-center text-center shadow-xl">
+              <span class="text-2xl mb-2">${item.icon}</span>
+              <p class="font-serif text-lg sm:text-xl leading-relaxed text-cream">
+                "${item.message}"
+              </p>
+              <span class="mt-3 text-[11px] font-bold tracking-widest uppercase text-amberGold">
+                — Tumhara Bhai, Sambhav ❤️
+              </span>
+            </div>
+          </div>
+        `;
+
+        const inner = wrapper.querySelector('.flip-inner');
+        const toggleCard = () => {
+          inner.classList.toggle('rotate-y-180');
+          playChime();
+        };
+
+        wrapper.addEventListener('click', toggleCard);
+        wrapper.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            toggleCard();
+          }
+        });
+
+        nicknameCardsGrid.appendChild(wrapper);
+      });
+
+      /* =========================================================================
+         8. INTERACTIVE WISH WALL
+         ========================================================================= */
+      const WISH_STORAGE_KEY = 'khushboo_18th_wishes_sambhav_v2';
+      const initialWishes = [
+        {
+          id: 1,
+          name: 'Tumhara Bhai, Sambhav',
+          tag: 'Meri Gudiya 🧸',
+          message: 'Happy 18th Birthday meri Gudiya! Chandni Chowk mein mera haath pakad kar chalna aur meri godi mein sona—yeh pal mere dil mein hamesha zinda rahenge. Love you endlessly!',
+          likes: 18,
+          liked: true,
+        },
+        {
+          id: 2,
+          name: 'Sambhav (Aapka Partner-in-Crime)',
+          tag: 'Chota Don 👑',
+          message: 'Aaj 18 ki ho gayi ho par mere liye hamesha meri wahi chhoti si natkhat betu rahogi. Hamesha ladna, naraz hona, aur khul kar hasna!',
+          likes: 12,
+          liked: false,
+        },
+        {
+          id: 3,
+          name: 'Dil Se Dua',
+          tag: 'Kaju Katli 🍬',
+          message: '3 Dec 2008 ko jo khushi is duniya mein aayi thi, woh hamesha aise hi chamakti rahe. Happy 18th Birthday Kuchu!',
+          likes: 9,
+          liked: false,
+        },
+      ];
+
+      let wishListData = [];
+      try {
+        const stored = localStorage.getItem(WISH_STORAGE_KEY);
+        wishListData = stored ? JSON.parse(stored) : [...initialWishes];
+      } catch (e) {
+        wishListData = [...initialWishes];
+      }
+
+      const wishesListEl = document.getElementById('wishesList');
+      const wishCountEl = document.getElementById('wishCount');
+      const wishForm = document.getElementById('wishForm');
+      const senderNameInput = document.getElementById('senderName');
+      const nicknameSelect = document.getElementById('nicknameSelect');
+      const wishMessageInput = document.getElementById('wishMessage');
+
+      function saveWishes() {
+        try {
+          localStorage.setItem(WISH_STORAGE_KEY, JSON.stringify(wishListData));
+        } catch (e) {}
+      }
+
+      function escapeHtml(text) {
+        const d = document.createElement('div');
+        d.textContent = text;
+        return d.innerHTML;
+      }
+
+      function renderWishWall() {
+        wishCountEl.textContent = wishListData.length;
+        wishesListEl.innerHTML = '';
+
+        wishListData.forEach((w) => {
+          const card = document.createElement('div');
+          card.className = 'bg-white/90 rounded-2xl p-4 border border-rosegold/25 shadow-xs transition-all';
+
+          card.innerHTML = `
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+              <div class="flex items-center gap-2">
+                <span class="font-serif font-bold text-lg text-deepPlum">${escapeHtml(w.name)}</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-blush text-rosegoldDark text-[11px] font-bold">
+                  ${escapeHtml(w.tag)}
+                </span>
+              </div>
+              <button
+                type="button"
+                class="like-wish-btn flex items-center gap-1 px-2.5 py-1 rounded-full text-xs font-bold border transition-all active:scale-90 ${w.liked ? 'bg-blush border-rosegold text-rosegoldDark' : 'bg-cream border-rosegold/25 text-softCocoa'}"
+              >
+                <span>${w.liked ? '❤️' : '🤍'}</span>
+                <span>${w.likes}</span>
+              </button>
+            </div>
+            <p class="text-sm text-softCocoa leading-relaxed">${escapeHtml(w.message)}</p>
+          `;
+
+          card.querySelector('.like-wish-btn').addEventListener('click', () => {
+            w.liked = !w.liked;
+            w.likes += w.liked ? 1 : -1;
+            saveWishes();
+            renderWishWall();
+            playChime();
+          });
+
+          wishesListEl.appendChild(card);
+        });
+      }
+
+      wishForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = senderNameInput.value.trim();
+        const message = wishMessageInput.value.trim();
+        const tag = nicknameSelect.value;
+        if (!name || !message) return;
+
+        wishListData.unshift({
+          id: Date.now(),
+          name,
+          tag,
+          message,
+          likes: 1,
+          liked: true,
+        });
+
+        saveWishes();
+        renderWishWall();
+        wishForm.reset();
+        launchConfetti(window.innerWidth / 2, window.innerHeight * 0.55, 65);
+        playChime();
+        showToast('💖 Aapka wish wall pe pin ho gaya!');
+      });
+
+      renderWishWall();
+    });
+  </script>
+</body>
+</html>
